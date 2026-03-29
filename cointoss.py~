@@ -1,0 +1,72 @@
+import sys
+import stdio
+import random 
+
+def main() :
+    total = 0
+    sim_num = int(sys.argv[1])
+
+    for _ in range(sim_num):
+
+    
+        num = True
+
+        count_truecoin = 0
+        count_Alice = 0
+        count_simBob = 0
+    
+        while num :
+            count_Alice = count_Alice + 1
+         
+            coin = random.randint(1,2)
+
+            if coin == 1 :
+                count_truecoin = count_truecoin + 1
+    
+            if coin == 2:
+                count_truecoin = 0
+
+            if count_truecoin == 2:
+                num = False
+
+        num = True
+
+        coin = 0
+
+        while num:
+            total = total + 1
+            count_simBob = count_simBob + 1 
+        
+            coin = random.randint(1,2)
+            coin1 = random.randint(1,2)
+
+            if (coin == 1 and  coin1 == 2) or (coin1 == 1 and coin == 2) :
+                num = False
+
+        if (count_Alice> count_simBob):
+        
+
+            
+
+    total = total / sim_num
+    
+    print(str(total))
+
+if __name__ == "__main__":
+    main()
+
+
+
+
+
+
+        
+
+
+
+            
+
+
+
+
+
