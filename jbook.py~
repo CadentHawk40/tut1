@@ -1,23 +1,24 @@
 import sys
 import array
-import math 
-import stdio #type:ignore
+import math
+import stdio  # type:ignore
 import random
 
-def main() ->None :
-    sim_num =int(sys.argv[1])
+
+def main() -> None:
+    sim_num = int(sys.argv[1])
 
     std.write("number of games:" + str(sim_num))
 
     suits = [Clubs, Spades, Dimonds, Hearts]
-    
+
     Clbs = 0
     cleft = 13
 
     Spd = 0
     sleft = 13
 
-    Dim = 0 
+    Dim = 0
     dleft = 13
 
     Hrts = 0
@@ -37,70 +38,47 @@ def main() ->None :
 
             hleft = 13
 
-
-            curcard = ''
+            curcard = ""
 
             i = 0
 
             while not deckfn:
                 i += 1
 
-                curcard = suits[random.randint(0,suits_left)]
+                curcard = suits[random.randint(0, suits_left)]
 
-                if curcard = Spades :
+                if curcard == Spades:
                     Spd += 1
                     sleft -= 1
-               
-                if curcard = Clubs :
+
+                if curcard == Clubs:
                     CLbs += 1
                     cleft -= 1
-               
-                if curcard = Hearts :
+
+                if curcard == Hearts:
                     Hrts += 1
                     hleft -= 1
-                
-                if curcard = Dimonds :
+
+                if curcard == Dimonds:
                     Dim += 1
                     dleft -= 1
 
-                if dleft = 0:
+                if dleft == 0:
                     suits_left -= 1
-                    suits.remove('Dimonds')
+                    suits.remove("Dimonds")
 
-                if hleft = 0:
+                if hleft == 0:
                     suits_left -= 1
-                    suits.remove('Hearts')
+                    suits.remove("Hearts")
 
-                if cleft = 0:
+                if cleft == 0:
                     suits_left -= 1
-                    suits.remove('Clubs')
+                    suits.remove("Clubs")
 
-                if sleft = 0:
+                if sleft == 0:
                     suits_left -= 1
-                    suits.remove('Spades')
+                    suits.remove("Spades")
 
-                if i = 13 :
+                if i == 13:
 
                     deckfn = True
-
-
-
-                    
-
-
-
-
-
-
-        
-
-
-
-
-
-
-
-
-
-
-
